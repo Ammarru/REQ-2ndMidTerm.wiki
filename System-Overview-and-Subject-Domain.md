@@ -13,4 +13,4 @@ Users can choose to start a chat with a potential match or ignore, removing thei
 
 # Subject Domain Diagram
 For a rough idea of the planned subject domain, please see the embedded draft-version of the subject domain diagram found below.
-
+[Subject Domain Diagram](https://drive.google.com/file/d/1zErTVXHHojaYwrXogASOYPDZx9shx7Cc/view?usp=sharing)
