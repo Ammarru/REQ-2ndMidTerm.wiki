@@ -6,6 +6,6 @@ During the signup process, it is compulsory for the user to provide their locati
 The user has the choice to accept or deny the 'Potential Match'.
 
 # Filtering Algorithm
-The criteria's that are taken into consideration is age, gender and city, for the user's to be able to filter their potential matches list to their preferences.
+The criteria's that are taken into consideration is age, gender and city, for the user's to be able to choose and filter their potential matches list to their preferences.
 
 # Sorting Algorithm
