@@ -1,4 +1,4 @@
-# Matching Process
+Matching Process
 
 The Matching Process takes place on the (Feed)main page once the user logs into the application. Then on the page, it shows the user a list of potential matches for them based on their location, the last location they have been active on, and the time they have been active on the app.
 
