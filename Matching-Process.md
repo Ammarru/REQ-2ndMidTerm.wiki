@@ -6,4 +6,6 @@ During the signup process, it is compulsory for the user to provide their locati
 
 The user has the choice to accept or deny the 'Potential Match'.
 
+# Filtering Algorithm
+
 # Sorting Algorithm
