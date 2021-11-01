@@ -1,7 +1,7 @@
 Features & UseCase
 
 
-##Main Features 
+###Main Features 
 - View others profile
 - Send or accept message requests 
 - Play/Upload greeting video message.
