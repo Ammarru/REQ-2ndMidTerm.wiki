@@ -7,11 +7,11 @@ Features & UseCase
 - Send or accept message requests: 
  One user can send a request to an another. The receiver can accept or decline a request
 - Play/Upload greeting video message: 
- User will be able to create a greeting video message to their profile and also play others greeting video message from others profile
+ User will be able to create a greeting video message to their profile and also play others greeting video message from their profile
 - Chat:
 Two users can send message to each other through the chat. 
 - Update Profile:
-Current signed in user is able to update his own profile
+Current signed in user is able to update their own profile
 
 
 ## UseCase Diagram: 
