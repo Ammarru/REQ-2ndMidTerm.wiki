@@ -5,5 +5,5 @@ Welcome to the wiki for Dating app for the hearing impaired. The goal of the pro
 # Table of Contents
 
 - [Index](#)
-- [Main Features and Use Cases]
-- [System Overview and Subject Domain]
+- [Main Features and Use Cases](#)
+- [System Overview and Subject Domain](#)
