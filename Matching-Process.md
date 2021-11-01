@@ -9,3 +9,18 @@ The user has the choice to accept or deny the 'Potential Match'.
 The criteria's that are taken into consideration is age, gender and city, for the user's to be able to choose and filter their potential matches list to their preferences.
 
 # Sorting Algorithm
+
+Your comparison inside the sort will: A (distance from you),B(last seen online) are in highest to lowest priority
+
+Compare Element 1's A with Element 2's A
+If greater or less return result
+Else Compare B
+If greater or less return result
+
+This can be extrapolated to A..n criteria with a simple loop.
+
+For Each Criteria in list of Criteria
+Compare Element 1's Criteria with Element 2's
+If greater or less return result
+Else continue 
+Return equal
