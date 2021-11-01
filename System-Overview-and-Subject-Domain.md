@@ -11,7 +11,7 @@ The app will operate on a feed style main page, where there will a scrolling lis
 Users can choose to start a chat with a potential match or ignore, removing their banner from the Feed. Starting a chat sends a message request to the potential match, giving them the option to accept or deny chatting with the user. 
 
 
-#Subject Domain Diagram
+# Subject Domain Diagram
 For a rough idea of the planned subject domain, please see the embedded draft-version of the subject domain diagram found below.
 
 ![Subject Domain Diagram - Simple UML draft](https://imgur.com/a/61Jkya3)
