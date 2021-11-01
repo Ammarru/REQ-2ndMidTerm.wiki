@@ -6,6 +6,6 @@ Welcome to the wiki for the Dating app for the hearing impaired. The goal of the
 
 - [Index](#)
 - [Main Features and Use Cases](https://github.com/Ammarru/REQ-2ndMidTerm/wiki/Main-Features-and-Use-Cases)
-- [Matching Process](#)
+- [Matching Process](https://github.com/Ammarru/REQ-2ndMidTerm/wiki/Matching-Process)
 - [System Overview and Subject Domain](#)
 
