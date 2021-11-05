@@ -16,7 +16,7 @@ Features & UseCase
 
 ## UseCase Diagram: 
 
-![UseCase](https://github.com/Ammarru/REQ-2ndMidTerm/blob/main/wiki_images/UseCase.jpg)
+![UseCase](https://github.com/Ammarru/REQ-2ndMidTerm/blob/main/wiki_images/UseCase%20(1).jpg)
 
 - [Diagram 🔗 ](https://app.diagrams.net/#G19GxrT4Rr4xDhj004yBwAA0izUqefOR-i)
 
