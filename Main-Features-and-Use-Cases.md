@@ -17,3 +17,7 @@ Current signed in user is able to update their own profile
 ## UseCase Diagram: 
 
 - [Diagram 🔗 ](https://app.diagrams.net/#G19GxrT4Rr4xDhj004yBwAA0izUqefOR-i)
+
+## Script:
+
+- [Script 🔗 ](https://docs.google.com/document/d/1stcd0R5fFH-zF2dwxLsNWrKmb-ZQvpk4MqfRDqc6Z6k/edit)
